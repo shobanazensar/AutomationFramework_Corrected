@@ -1,0 +1,25 @@
+{
+  "configId": "config-1779173980793-5i4cgwwxj",
+  "app": "playwright-typescript-framework-1779173980710",
+  "project": "playwright-typescript-framework-1779173980710",
+  "url": "https://digital-onboarding-fe.bravesky-d9f9eeb7.eastus2.azurecontainerapps.io/",
+  "appUrl": "https://digital-onboarding-fe.bravesky-d9f9eeb7.eastus2.azurecontainerapps.io/",
+  "framework": "Playwright",
+  "language": "TypeScript",
+  "testType": "Web UI",
+  "mode": "framework",
+  "testTypes": [
+    "Web UI"
+  ],
+  "locatorStrategy": "Application UI",
+  "locatorAppUrl": "https://digital-onboarding-fe.bravesky-d9f9eeb7.eastus2.azurecontainerapps.io/",
+  "locatorUsername": null,
+  "locatorPassword": null,
+  "pipeline": null,
+  "flowPreview": null,
+  "reports": [
+    "HTML"
+  ],
+  "outputDir": "/Users/s.sathyanathan/ZenseQI/zense_ai_qi/zense-ai-casegeni/zense-ai-qi-demo/agents/auto-playpilot/autopilot-ui/generated-projects/playwright-typescript-framework-1779173980710",
+  "generatedAt": "2026-05-19T07:00:00.255Z"
+}
